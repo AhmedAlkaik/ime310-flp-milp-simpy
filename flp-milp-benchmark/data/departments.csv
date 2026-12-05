@@ -1,0 +1,11 @@
+id,app_id,name,width_m,height_m,source
+D1,2,Raw Material Area,42.97,172.60,Table 6
+D2,3,Fin Folding and Rib Welding,42.97,86.30,Table 6
+D3,4,Welded Ribs,47.50,38.10,Table 6
+D4,5,Tank Assembly Area,47.50,76.50,Table 6
+D5,6,Welding Area,47.50,76.50,Table 6
+D6,7,Shot Blasting,47.50,76.50,Table 6
+D7,8,Testing Waiting Area,48.00,97.56,Table 6
+D8,9,Testing Area,38.56,97.56,Table 6
+D9,10,Painting Area,47.65,97.56,Table 6
+D10,11,Painted Tanks Storage Area,47.65,97.56,Table 6

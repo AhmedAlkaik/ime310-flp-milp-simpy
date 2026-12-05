@@ -1,0 +1,10 @@
+from_id,to_id,effective_weight_le_per_m,cost_per_unit_flow_per_m,derivation_method
+D1,D2,28.0,28.0,baseline_tmhc_le / baseline_distance_m
+D2,D3,51.81395348837209,12.953488372093023,baseline_tmhc_le / baseline_distance_m
+D3,D4,36.90987124463519,9.227467811158798,baseline_tmhc_le / baseline_distance_m
+D4,D5,10.737704918032787,10.737704918032787,baseline_tmhc_le / baseline_distance_m
+D5,D6,28.076923076923077,28.076923076923077,baseline_tmhc_le / baseline_distance_m
+D6,D7,28.078175895765474,28.078175895765474,baseline_tmhc_le / baseline_distance_m
+D7,D8,14.989293361884368,14.989293361884368,baseline_tmhc_le / baseline_distance_m
+D8,D9,28.44875346260388,28.44875346260388,baseline_tmhc_le / baseline_distance_m
+D9,D10,14.961832061068703,14.961832061068703,baseline_tmhc_le / baseline_distance_m

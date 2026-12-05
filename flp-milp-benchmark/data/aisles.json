@@ -1,0 +1,20 @@
+{
+    "factory": {
+        "width_m": 140.0,
+        "height_m": 570.0,
+        "origin": "bottom_left"
+    },
+    "vertical_aisle": {
+        "x": 55.0,
+        "y": 0.0,
+        "width": 20.0,
+        "height": 570.0
+    },
+    "horizontal_aisle": {
+        "x": 0.0,
+        "y": 100.0,
+        "width": 140.0,
+        "height": 20.0
+    },
+    "source": "Digitized from Figure 15; Y_T set to 100.0m to allow D8/D9 (h=97.56m) below the horizontal aisle"
+}
