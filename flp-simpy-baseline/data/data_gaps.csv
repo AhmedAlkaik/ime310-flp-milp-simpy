@@ -1,0 +1,18 @@
+﻿gap_id,required_information,simulation_component,availability_in_paper,recommended_handling
+G01,Complete route sequence and mapping of Figure 9 stations onto Figure 5,SimPy routing,Partially published,Use Figure 5 for main route; confirm Spot Welding position and exact Tank Weld Testing mapping.
+G02,Processing times for 11 workstations absent from Table 4,SimPy service times,Derived from Figures 9 and 10,"Estimates use rounded utilization and output charts; label as derived, replace if author provides records."
+G03,Exact machine capacities for each workstation,Resource capacity,Missing,Use capacity 1 per named station only as a pilot assumption.
+G04,Welding 1/2/3 parallel eligibility and dispatch rule,Parallel resources,Partially supported by charter,Charter sums outputs 118+117+214=449; confirm whether identical/alternative servers and job assignment policy.
+G05,"5-ton crane speed, loading/unloading time and exact eligible transfers",Material handling,Missing,Do not model all transfers as crane moves; use placeholder until clarified.
+G06,Appendix A4 reported time consistency with stated 40 m/min,Transport time,Inconsistent / needs clarification,Preserve A4 reported times and record distance/40 values separately.
+G07,Buffer capacities and blocking behavior,Queues/WIP,Missing,Use unbounded buffers for first logic pilot only; capacity is not published.
+G08,Rust occurrence and rust-size probabilities,Rework branch,Missing,No-rust path only for nominal pilot; explicit assumption.
+G09,Welding defect probability and repair duration,Rework branch,Missing,No-defect path only for nominal pilot; explicit assumption.
+G10,Manual sanding and re-welding service times/resources,Rework operations,Missing,Keep branches in route graph but do not activate without parameters.
+G11,"Exact shift start/end times, breaks and downtime calendar",Operating calendar,Partial,2 shifts x 7 h and 26 days are known; exact daily clock times are not.
+G12,Interpretation of 10-day warm-up relative to one-month run length,Run horizon,Ambiguous,"Use charter's 140h warm-up + 364h measurement, label as interpretation."
+G13,Raw material release/interarrival policy,Source process,Missing,Test both continuous supply and charter's 530/month demand scenario.
+G14,Exact substation sequence within Tank Painting,Painting routing,Partially supported by figures,Use candidate sequence from Figure 8 labels; mark as inferred and await confirmation.
+G15,Spot Welding station location and route role,Station mapping,Unclear,Appears in Figure 9 and Table 4 but not explicitly in Figure 5 tank-stream route.
+G16,Exact baseline WIP numeric time-series,WIP validation,Figures only,Figures 11-14 show WIP patterns but no downloadable raw observations.
+G17,Reconcile Table 4 actual processing times/outputs with Figure 9 FlexSim station outputs and baseline 448/month,Processing-time calibration and baseline throughput,Published values do not align one-to-one,"Keep Table 4 actual times/outputs separate from Figure 9/10 FlexSim outputs. For example, Fin Folding 0.87 h over 364 h implies about 418 units, while Figure 9 shows 460. Request clarification; do not force the model to 448 by changing times without evidence."

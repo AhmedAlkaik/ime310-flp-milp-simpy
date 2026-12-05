@@ -1,0 +1,27 @@
+﻿from_node,to_node,condition,evidence_status,notes
+raw_material_input,warehouse_buffer,ALWAYS,FUNCTIONAL_AREA_MAPPING,Warehouse is shown as a separate functional area and as origin of the A3 material-flow link.
+warehouse_buffer,raw_material_buffer,ALWAYS,PUBLISHED_FROM_TO_LINK,Appendix A3/A4 link Warehouse -> Raw Material Area.
+raw_material_buffer,fin_folding,ALWAYS,PUBLISHED_FROM_TO_LINK,Appendix A3/A4 link Raw Material Area -> Fin Folding/Rib Welding area.
+testing_waiting_buffer,testing,ALWAYS,PUBLISHED_FROM_TO_LINK,Appendix A3/A4 link Testing Waiting Area -> Testing Area.
+rust_check,testing_waiting_buffer,NO_RUST,NOMINAL_ASSUMPTION_PLUS_FUNCTIONAL_AREA,No-rust branch proceeds toward testing via the testing-waiting area.
+manual_sanding,testing_waiting_buffer,AFTER_SANDING,BRANCH_NOT_CALIBRATED,Small-rust repair path proceeds to testing; manual sanding time unknown.
+rib_welding,welded_ribs_buffer,OPTIONAL_STAGING,FUNCTIONAL_AREA_ONLY,D3 exists in Table A1/A3 but Figure 5 shows direct rib-welding-to-tank-assembly flow; do not force a buffer dwell without evidence.
+welded_ribs_buffer,assembly,OPTIONAL_STAGING,FUNCTIONAL_AREA_ONLY,Optional D3 staging link; keep disabled unless confirmed.
+fin_folding,rib_welding,ALWAYS,NOMINAL,Order shown in Figure 5.
+rib_welding,assembly,ALWAYS,NOMINAL,Order shown in Figure 5.
+assembly,tank_welding_pool,ALWAYS,NOMINAL_CANDIDATE,Figure 5 tank welding represented by three stations in Figure 9; verify parallel assignment.
+tank_welding_pool,shot_blasting,ALWAYS,NOMINAL,Order shown in Figure 5.
+shot_blasting,rust_check,ALWAYS,NOMINAL,Figure 5 shows rust check after shot blasting.
+rust_check,rust_size_check,RUST_PRESENT,BRANCH_NOT_CALIBRATED,Probability not published.
+rust_size_check,shot_blasting,LARGE_RUST,BRANCH_NOT_CALIBRATED,Large rust returns to shot blasting.
+rust_size_check,manual_sanding,SMALL_RUST,BRANCH_NOT_CALIBRATED,Small rust goes to manual sanding.
+testing,weld_defect_check,ALWAYS,NOMINAL_CANDIDATE,Testing mapped to Tank Welds Testing; confirm.
+weld_defect_check,re_welding_fix,DEFECT_PRESENT,BRANCH_NOT_CALIBRATED,Probability/repair time not published.
+weld_defect_check,washing_mc,NO_DEFECT,NOMINAL_ASSUMPTION,No-welding-defect branch proceeds toward tank painting.
+re_welding_fix,washing_mc,AFTER_REPAIR,BRANCH_NOT_CALIBRATED,Repair branch returns to tank painting.
+washing_mc,furnace,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Candidate sequence within Tank Painting; verify with authors.
+furnace,first_powder_coating,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Candidate sequence inferred from Figure 8 station names.
+first_powder_coating,chemical_treatment_1,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Candidate sequence inferred from Figure 8 station names.
+chemical_treatment_1,second_powder_coating,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Candidate sequence inferred from Figure 8 station names.
+second_powder_coating,chemical_treatment_2,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Candidate sequence inferred from Figure 8 station names.
+chemical_treatment_2,painted_tanks_storage,ALWAYS,PAINTING_LINE_SEQUENCE_ASSUMPTION,Storage appears as a separate output in Figure 9.

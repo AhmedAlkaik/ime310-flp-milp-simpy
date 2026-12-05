@@ -1,0 +1,10 @@
+test_id,test_name,measured_result,expected_result,status
+TEST_1,"One machine, one job","svc=52.20 min, finish=52.20 min","svc=52.20 min, finish=52.20 min",PASS
+TEST_2,"One machine, multiple jobs FCFS","ends=[(1, 30.0), (2, 60.0), (3, 90.0)], throughput=3","ends=[(1,30),(2,60),(3,90)], throughput=3",PASS
+TEST_3,Two serial machines downstream waiting,"s2_waits=[0.0, 15.0]","s2_waits=[0.0, 15.0]",PASS
+TEST_4,Three parallel welding servers,"makespan=120.0 min, jobs=4","makespan=120.0 min, jobs=4 (parallel, non-sequential)",PASS
+TEST_5,Crane FCFS isolated unit test (synthetic durations),"waits=[0.0, 15.0, 25.0], util=45.0%","waits=[0.0, 15.0, 25.0], util=45.0%",PASS
+TEST_6,Time-weighted WIP calculation,avg_wip=2.0000,avg_wip=2.0000,PASS
+TEST_7,Resource utilization calculation,util=50.00%,util=50.00%,PASS
+TEST_8,Integrated nominal tank-routing pilot,throughput=30 tanks in 1500 min,"throughput > 0, no invalid transitions",PASS
+TEST_9,Full 504h baseline simulation (Scenario A),system_throughput=419 tanks,"All assertions pass, deterministic steady state",PASS

@@ -1,0 +1,16 @@
+﻿station_id,candidate_department_id,mapping_status,evidence,notes
+fin_folding,D2,DIRECT_NAME_MATCH,Table A1 D2; Figure 5/9,Fin folding is within Fin Folding and Rib Welding area.
+rib_welding,D2,DIRECT_NAME_MATCH,Table A1 D2; Figure 5/9,Rib welding operation is named as part of D2.
+spot_welding,,NEEDS_CONFIRMATION,Figure 9; Table 4; Figure 8,"Station exists in Figure 9/Table 4, but is not explicit in Figure 5's tank-stream route and the department assignment is not unambiguous."
+assembly,D4,NAME_MATCH,Table A1; Figure 5; Figure 9,Tank assembly.
+welding_1,D5,FUNCTIONAL_MAPPING,Table A1 D5; Figure 8/9,Part of welding area; charter treats Welding 1/2/3 as parallel capacity.
+welding_2,D5,FUNCTIONAL_MAPPING,Table A1 D5; Figure 8/9,Part of welding area; charter treats Welding 1/2/3 as parallel capacity.
+welding_3,D5,FUNCTIONAL_MAPPING,Table A1 D5; Figure 8/9,Part of welding area; charter treats Welding 1/2/3 as parallel capacity.
+shot_blasting,D6,NAME_MATCH,Table A1; Figure 5/9,
+testing,D8,CANDIDATE_MAPPING,Table A1 D8/D9; Figure 5/9,Could represent Tank Welds Testing in Figure 5; request confirmation.
+washing_mc,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.
+furnace,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.
+first_powder_coating,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.
+chemical_treatment_1,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.
+second_powder_coating,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.
+chemical_treatment_2,D9,FUNCTIONAL_MAPPING,Table A1 Painting Area; Figure 8/9,Painting-line sub-process; exact internal layout not provided.

@@ -1,0 +1,16 @@
+station_id,paper_station_name,route_status,simpy_output,flexsim_output_figure9,flexsim_output_table5,error_vs_figure9_pct,error_vs_table5_pct
+washing_mc,Washing M/C,ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+furnace,Furnace,ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+first_powder_coating,First powder coating,ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+chemical_treatment_1,Chemical treatment (1st),ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+second_powder_coating,Second powder coating,ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+chemical_treatment_2,Chemical treatment (2nd),ACTIVE_IN_NOMINAL_ROUTE,419.0,448,,6.4732142857142865,
+spot_welding,Spot welding,EXCLUDED_UNMAPPED,,460,460.0,,
+rib_welding,Rib welding,ACTIVE_IN_NOMINAL_ROUTE,419.0,458,458.0,8.51528384279476,8.51528384279476
+assembly,Assembly,ACTIVE_IN_NOMINAL_ROUTE,419.0,451,,7.095343680709535,
+welding_1,Welding 1,ACTIVE_IN_NOMINAL_ROUTE,105.0,118,,11.016949152542372,
+testing,Testing,ACTIVE_IN_NOMINAL_ROUTE,418.0,448,,6.696428571428571,
+shot_blasting,Shot blasting,ACTIVE_IN_NOMINAL_ROUTE,418.0,449,449.0,6.904231625835189,6.904231625835189
+welding_2,Welding 2,ACTIVE_IN_NOMINAL_ROUTE,104.0,117,,11.11111111111111,
+welding_3,Welding 3,ACTIVE_IN_NOMINAL_ROUTE,209.0,214,,2.336448598130841,
+fin_folding,Fin folding,ACTIVE_IN_NOMINAL_ROUTE,419.0,460,460.0,8.91304347826087,8.91304347826087

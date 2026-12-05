@@ -1,0 +1,6 @@
+﻿buffer_id,buffer_name,candidate_department_id,capacity_units,runtime_capacity,source,status,notes
+warehouse_buffer,Warehouse,OUTSIDE_10_DEPT_SCOPE,,UNBOUNDED_PROVISIONAL,Table A1; paper p.19,CAPACITY_NOT_PUBLISHED,Warehouse is excluded from the ten-department GA optimization but exists as a functional area.
+raw_material_buffer,Raw Material Area,D1,,UNBOUNDED_PROVISIONAL,Table A1/Table 6,CAPACITY_NOT_PUBLISHED,Treat as input buffer until actual capacity is known.
+welded_ribs_buffer,Welded Ribs,D3,,UNBOUNDED_PROVISIONAL,Table A1/Table 6/Figure A2,CAPACITY_NOT_PUBLISHED,Functional/staging area; capacity not reported.
+testing_waiting_buffer,Testing Waiting Area,D7,,UNBOUNDED_PROVISIONAL,Table A1/Table 6,CAPACITY_NOT_PUBLISHED,Explicit waiting area; capacity not reported.
+painted_tanks_storage,Painted Tanks Storage Area,D10,,UNBOUNDED_PROVISIONAL,Figure 9/Table 6,CAPACITY_NOT_PUBLISHED,Use as simulation output sink for tank-only model; paper reports 448 units/month at this point in Figure 9.

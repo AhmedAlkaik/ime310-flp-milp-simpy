@@ -1,0 +1,16 @@
+resource_id,avg_wait_min,min_wait_min,max_wait_min,jobs_started_in_window,avg_queue_wip
+washing_mc,0.0,0.0,0.0,460,0.0
+furnace,0.0,0.0,0.0,460,0.0
+first_powder_coating,0.0,0.0,0.0,460,0.0
+chemical_treatment_1,0.0,0.0,0.0,460,0.0
+second_powder_coating,0.0,0.0,0.0,460,0.0
+chemical_treatment_2,0.0,0.0,0.0,460,0.0
+rib_welding,0.0,0.0,0.0,460,0.0
+assembly,0.0,0.0,0.0,460,0.0
+welding_1,0.0,0.0,0.0,115,0.0
+testing,0.0,0.0,0.0,460,0.0
+shot_blasting,0.893025000000485,0.0,2.553300000003219,460,0.01880913461539483
+welding_2,0.0,0.0,0.0,115,0.0
+welding_3,0.0,0.0,0.0,230,0.0
+fin_folding,35.74829999999929,35.74829999999747,35.74829999999929,460,0.7529395604395557
+tank_welding_pool,0.0,0.0,0.0,460,0.0

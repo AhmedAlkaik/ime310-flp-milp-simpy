@@ -1,0 +1,5 @@
+station_id,paper_station_name,route_status,simpy_output,actual_factory_output_table4,error_vs_table4_pct,within_10pct_table4_target
+spot_welding,Spot welding,EXCLUDED_UNMAPPED,,491.0,,
+rib_welding,Rib welding,ACTIVE_IN_NOMINAL_ROUTE,419.0,436.0,3.89908256880734,True
+shot_blasting,Shot blasting,ACTIVE_IN_NOMINAL_ROUTE,418.0,469.0,10.874200426439232,False
+fin_folding,Fin folding,ACTIVE_IN_NOMINAL_ROUTE,419.0,418.0,0.23923444976076555,True

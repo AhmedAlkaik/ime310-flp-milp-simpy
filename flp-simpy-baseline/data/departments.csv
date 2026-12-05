@@ -1,0 +1,11 @@
+﻿department_id,department_name,width_m,height_m,source,notes
+D1,Raw Material Area,42.97,172.6,"Paper Table 6, p.19",Ten-department GA/MILP scope. The separate warehouse in Table A1 is excluded from these ten optimized departments.
+D2,Fin Folding and Rib Welding,42.97,86.3,"Paper Table 6, p.19",Includes fin folding and rib welding functional area.
+D3,Welded Ribs,47.5,38.1,"Paper Table 6, p.19",Functional/staging area; not listed as a separate machine in Figure 9.
+D4,Tank Assembly Area,47.5,76.5,"Paper Table 6, p.19",
+D5,Welding Area,47.5,76.5,"Paper Table 6, p.19","Figure 9 has Welding 1, 2 and 3; charter treats their capacity as parallel."
+D6,Shot Blasting,47.5,76.5,"Paper Table 6, p.19",
+D7,Testing Waiting Area,48.0,97.56,"Paper Table 6, p.19","Waiting/buffer area, not a processing machine."
+D8,Testing Area,38.56,97.56,"Paper Table 6, p.19",Candidate mapping for the paper's Testing / tank weld testing; confirm.
+D9,Painting Area,47.65,97.56,"Paper Table 6, p.19",Six Figure 9 painting-line stations are provisionally grouped here.
+D10,Painted Tanks Storage Area,47.65,97.56,"Paper Table 6, p.19","Storage/output buffer, not a processing workstation."

@@ -1,0 +1,7 @@
+﻿decision_id,branch,probability,default_pilot_probability,source,status,notes
+rust_check,RUST_PRESENT,,0.0,Figure 5,PROBABILITY_NOT_PUBLISHED,Set to zero only for the nominal no-rework pilot; do not present as measured factory probability.
+rust_check,NO_RUST,,1.0,Figure 5,PILOT_ASSUMPTION,Complement of provisional zero rust probability.
+rust_size_check,LARGE_RUST,,,Figure 5,PROBABILITY_NOT_PUBLISHED,Conditional probability given rust present; large rust returns to shot blasting.
+rust_size_check,SMALL_RUST,,,Figure 5,PROBABILITY_NOT_PUBLISHED,Conditional probability given rust present; small rust receives manual sanding.
+weld_defect_check,DEFECT_PRESENT,,0.0,Figure 5,PROBABILITY_NOT_PUBLISHED,Set to zero only for nominal no-rework pilot; re-weld/repair time unavailable.
+weld_defect_check,NO_DEFECT,,1.0,Figure 5,PILOT_ASSUMPTION,Complement of provisional zero defect probability.

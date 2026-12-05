@@ -1,0 +1,25 @@
+﻿node_id,node_name,node_type,routing_status,source,notes
+warehouse_buffer,Warehouse,external_buffer,nominal_input,Paper Table A1/A3; Appendix A,Separate functional area; excluded from the ten-department GA optimization.
+raw_material_buffer,Raw Material Area,buffer,nominal_input,Paper Table A1/Table 6,D1; material enters production from this area.
+testing_waiting_buffer,Testing Waiting Area,buffer,nominal_candidate,Paper Table A1/Table 6 and Appendix A3,D7; explicit waiting area between Shot Blasting and Testing in the From-To matrix.
+welded_ribs_buffer,Welded Ribs,buffer_or_functional_area,candidate,Paper Table A1/Table 6,D3; functional area shown in layout data. No explicit holding rule/capacity published.
+raw_material_input,Raw material input,source,nominal,Table A1/A3; Figure 8,Start point; exact release policy unknown.
+fin_folding,Fin folding,station,nominal,Figure 5; Figure 9,
+rib_welding,Rib welding,station,nominal,Figure 5; Figure 9,Figure 5 label appears as RIP WELDING; interpreted as rib welding in paper context.
+spot_welding,Spot welding,station,unmapped,Figure 9; Table 4,"Published station, but Figure 5 tank-stream route does not show it explicitly."
+assembly,Tank Assembly,station,nominal,Figure 5; Figure 9,
+tank_welding_pool,Tank welding (Welding 1/2/3),parallel_resource_group,nominal_candidate,Figure 5; Figure 8/9; Project Charter,"Three named welding stations; charter explicitly describes parallel capacity, but exact dispatch/eligibility details need confirmation."
+shot_blasting,Shot blasting,station,nominal,Figure 5; Figure 9,
+rust_check,Check if there is rust,decision,branch_unknown,Figure 5,Rust probability is not reported.
+rust_size_check,Classify rust size,decision,branch_unknown,Figure 5,Large rust returns to shot blasting; small rust goes to manual sanding.
+manual_sanding,Manual sanding with sanding pads,unreported_operation,branch_unknown,Figure 5,No processing time/capacity published.
+testing,Tank weld testing / Testing,station_candidate,nominal_candidate,Figure 5; Figure 9,Candidate mapping; confirm whether Figure 9 Testing represents this process.
+weld_defect_check,Check for welding defects,decision,branch_unknown,Figure 5,Welding defect probability is not reported.
+re_welding_fix,Re-welding and defect repair,unreported_operation,branch_unknown,Figure 5,No repair time/capacity published.
+washing_mc,Washing M/C,station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+furnace,Furnace,station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+first_powder_coating,First powder coating,station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+chemical_treatment_1,Chemical treatment (1st),station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+second_powder_coating,Second powder coating,station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+chemical_treatment_2,Second chemical treatment,station,painting_line_candidate,Figure 8/9,Internal painting-line order to be verified.
+painted_tanks_storage,Painted tanks storage,output_buffer,output,Figure 9; Table 6,Recommended tank-stream simulation boundary; final assembly belongs to the merged stream.

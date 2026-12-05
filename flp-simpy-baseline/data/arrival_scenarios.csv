@@ -1,0 +1,4 @@
+﻿scenario_id,input_rate_per_month,interarrival_min,status,description
+PILOT_UNLIMITED_SUPPLY,,,MODELING_TEST,Keep raw material available continuously; use for verifying routes/resources and finding capacity-limited output. Not a published arrival policy.
+CHARTER_DEMAND_530_PER_MONTH,530,41.2075,CHARTER_APPROXIMATION,"Approximate active-part demand quoted in charter; use as scenario only, not as verified raw-material release policy."
+PAPER_SIMULATION_OUTPUT_REFERENCE,,,OUTPUT_TARGET_NOT_INPUT,"448 tanks/month is a reported/charter baseline output reference, not an arrival rate. Do not use it as source interarrival."

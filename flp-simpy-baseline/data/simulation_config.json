@@ -1,0 +1,62 @@
+{
+  "project": "IME 310 PBL - Transformer Tank Manufacturing Baseline",
+  "source_paper": "Fikry & Zamzam (2026), An Integrated Decision-Support Workflow for Facility Layout Planning, Applied System Innovation 9, 156",
+  "time_unit": "minute",
+  "clock_mode": "compressed_operating_time",
+  "clock_mode_explanation": "The source reports 2 shifts/day x 7 h/shift x 26 days/month. Exact shift clock times and breaks are not published. For first baseline prototype, run on an operating-time clock that excludes off-shift time. Add an explicit calendar later only if shift start/end times are obtained.",
+  "operating_schedule": {
+    "shifts_per_day": 2,
+    "hours_per_shift": 7,
+    "working_days_per_month": 26,
+    "operating_hours_per_day": 14,
+    "operating_hours_per_month": 364,
+    "operating_minutes_per_month": 21840
+  },
+  "warmup": {
+    "paper_warmup_days": 10,
+    "warmup_operating_hours": 140,
+    "warmup_minutes": 8400
+  },
+  "run_horizon": {
+    "paper_run_length": "1 month",
+    "charter_interpretation": "warm-up is additional to the 364-hour measurement period",
+    "measurement_operating_hours": 364,
+    "measurement_minutes": 21840,
+    "total_operating_hours": 504,
+    "total_minutes": 30240,
+    "important_note": "Paper Table 3 says run length=1 month and warm-up=10 days, but does not clearly state whether warm-up is included in the one-month run. The charter interprets the 364-hour measurement horizon after a 140-hour warm-up. Preserve this as an explicit assumption and request confirmation."
+  },
+  "arrival_scenarios": {
+    "capacity_test": {
+      "description": "Continuous raw-material availability; use to test routing, resource queues and bottlenecks without starvation.",
+      "arrival_policy": "infinite_supply_or_release_as_soon_as_source_can_create_job",
+      "source_status": "MODELING_EXPERIMENT_NOT_PAPER_DATA"
+    },
+    "demand_driven_charter_scenario": {
+      "monthly_input_demand": 530,
+      "operating_hours_per_month": 364,
+      "interarrival_hours": 0.68679245,
+      "interarrival_minutes": 41.2075,
+      "source_status": "APPROXIMATE_DEMAND_FROM_PROJECT_CHARTER; NOT A REPORTED RAW-MATERIAL ARRIVAL PROCESS",
+      "note": "Use as a separate scenario, not as a verified factory release policy."
+    }
+  },
+  "reference_output": {
+    "initial_layout_system_throughput_target_units_per_month": 448,
+    "source": "Project Charter and paper Figure 9 downstream stations",
+    "note": "This is a reference target/benchmark, not a raw-material arrival rate."
+  },
+  "nominal_pilot_branch_defaults": {
+    "rust_present_probability": 0.0,
+    "welding_defect_probability": 0.0,
+    "interpretation": "No-rust/no-welding-defect deterministic path for the first pilot only. These probabilities are NOT published data; switch on branching only after probabilities and repair times are obtained or explicitly designed as scenarios."
+  },
+  "output_boundary": "Painted Tanks Storage Area (D10). Do not model the merged Final Assembly / transformer testing stream in the tank-only baseline unless the project scope is expanded.",
+  "machine_capacities": "Use provisional capacity 1 per named workstation; treat Welding 1/2/3 as three candidate parallel servers in one tank-welding pool per project charter. The paper does not publish complete machine capacities or dispatch policy details.",
+  "notes": [
+    "Use stations.csv runtime_time_provisional_min as an initial parameter choice, but retain both actual and derived columns for sensitivity/calibration.",
+    "For the four operations listed in Table 4, provisional runtime uses Table 4 actual processing times; the 11 missing times use estimates derived from Figure 9 and Figure 10 as specified in the project charter.",
+    "Do not hard-code missing rust/defect probabilities, manual sanding time, re-welding time, buffer capacities, crane speed, loading/unloading time, or crane routing.",
+    "Do not interpret the 40 m/min handling speed as automatically applicable to the 5-ton crane. The A4 reported times conflict with simple distance/40 calculations."
+  ]
+}

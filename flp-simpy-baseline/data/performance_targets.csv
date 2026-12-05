@@ -1,0 +1,16 @@
+﻿station_id,flexsim_baseline_output_figure9_units_month,actual_factory_output_table4_units_month,flexsim_model_output_table5_units_month,source_note
+washing_mc,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+furnace,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+first_powder_coating,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+chemical_treatment_1,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+second_powder_coating,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+chemical_treatment_2,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+spot_welding,460,491,460,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+rib_welding,458,436,458,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+assembly,451,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+welding_1,118,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+testing,448,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+shot_blasting,449,469,449,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+welding_2,117,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+welding_3,214,,,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
+fin_folding,460,418,460,Figure 9 is station output in initial layout; Table 4 is actual factory output for four processes; Table 5 is FlexSim-vs-actual comparison for those four.
