@@ -67,8 +67,10 @@ class SimulationConfig:
     welding_tie_break: str = "ID_ORDER"  # "ID_ORDER" | "FASTEST_FIRST"
 
     # Transport & crane configuration
-    transport_mode: str = "TABLE_A4"  # "NONE" | "TABLE_A4" | "SPEED_40"
+    transport_mode: str = "TABLE_A4"  # "NONE" | "TABLE_A4" | "SPEED_40" | "MANHATTAN_PARAMETERIZED"
     bypass_d3_use_sum_a4: bool = True
+    milp_coordinates_csv: Path | str | None = None
+    handling_speed_m_per_min: float = 40.0
     crane_required_links: list[tuple[str, str]] = field(default_factory=list)
     crane_capacity: int = 1
 

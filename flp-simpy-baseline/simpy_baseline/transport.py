@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Generator
 
+import pandas as pd
 import simpy
 
 from .config import SimulationConfig
@@ -50,6 +51,14 @@ class TransportManager:
                 crane_required=str(row["crane_required"]),
             )
 
+        self._coords: dict[str, tuple[float, float]] = {}
+        if self.config.transport_mode == "MANHATTAN_PARAMETERIZED":
+            if not self.config.milp_coordinates_csv:
+                raise ValueError("milp_coordinates_csv must be set for MANHATTAN_PARAMETERIZED mode.")
+            coords_df = pd.read_csv(self.config.milp_coordinates_csv)
+            for _, row in coords_df.iterrows():
+                self._coords[str(row["id"])] = (float(row["x"]), float(row["y"]))
+
     def _link_delay(self, area_pair: tuple[str, str]) -> float:
         link = self.links.get(area_pair)
         if link is None:
@@ -60,6 +69,16 @@ class TransportManager:
             return link.speed_40_min
         if self.config.transport_mode == "TABLE_A4":
             return link.reported_table_a4_min
+        if self.config.transport_mode == "MANHATTAN_PARAMETERIZED":
+            if area_pair == ("WAREHOUSE", "D1"):
+                return link.reported_table_a4_min
+            u, v = area_pair
+            if u not in self._coords or v not in self._coords:
+                raise KeyError(f"Missing MILP coordinates for link {area_pair}")
+            xu, yu = self._coords[u]
+            xv, yv = self._coords[v]
+            dist_m = abs(xu - xv) + abs(yu - yv)
+            return dist_m / float(self.config.handling_speed_m_per_min)
         raise ValueError(f"Unknown transport_mode: {self.config.transport_mode}")
 
     def get_area_pairs_for_transition(self, from_node: str, to_node: str) -> list[tuple[str, str]]:

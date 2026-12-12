@@ -1,6 +1,6 @@
-scenario,status,optimal_tmhc_le,solve_time_s,pct_vs_internal_baseline,paper_ga_best,paper_ga_mean
-S1_Fixed_0m,Optimal,17139.6642,70.6569,294.74,3948.0,4591.0
-S2_Fixed_2m,Optimal,17403.2442,107.8113,300.81,3948.0,4591.0
-S3_Rotated_0m,Optimal,17139.6642,99.4468,294.74,3948.0,4591.0
-S4_Rotated_2m,Optimal,17403.2442,91.3146,300.81,3948.0,4591.0
-S1_Fixed_0m_40m_per_min,Optimal,4347.6462,138.4421,0.13,3948.0,4591.0
+scenario,status,optimal_tmhc_le,solve_time_s,pct_vs_internal_baseline,paper_ga_best,paper_ga_mean,allow_rotation,clearance_m,cost_basis
+S1_Fixed_0m,Optimal,17139.6642,70.6569,294.74,3948.0,4591.0,False,0.0,appendix_a4_rate
+S2_Fixed_2m,Optimal,17403.2442,107.8113,300.81,3948.0,4591.0,False,2.0,appendix_a4_rate
+S3_Rotated_0m,Optimal,17139.6642,99.4468,294.74,3948.0,4591.0,True,0.0,appendix_a4_rate
+S4_Rotated_2m,Optimal,17403.2442,91.3146,300.81,3948.0,4591.0,True,2.0,appendix_a4_rate
+S1_Fixed_0m_40m_per_min,Optimal,4347.6462,138.4421,0.13,3948.0,4591.0,False,0.0,speed_40_m_per_min

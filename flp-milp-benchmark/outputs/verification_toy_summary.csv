@@ -1,0 +1,6 @@
+case_id,description,allow_rotation,status,analytical_z,milp_z,abs_error,solve_time_s
+V1,"N=2 basic (50x50, no aisle)",False,Optimal,100.0,99.999999,9.999999974752427e-07,0.14
+V2,"N=3 chain (100x100, no aisle)",False,Optimal,200.0,200.0,0.0,0.4531
+V3_fixed,"N=2 rotation Fixed (100x100, no aisle)",False,Optimal,250.0,249.999999,9.999999974752427e-07,0.0578
+V3_rotated,"N=2 rotation Rotated (100x100, no aisle)",True,Optimal,100.0,99.99999999999984,1.5631940186722204e-13,0.1646
+V4,"N=4 aisle (40x22, vertical aisle x in [15,25])",False,Optimal,400.0,399.99999999999915,8.526512829121202e-13,0.8126

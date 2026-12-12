@@ -1,6 +1,6 @@
 # MILP-to-SimPy Integration Specification (`S0` vs. `S1` & `S2`)
 
-This contract defines the exact data interface between **Ahmed Hassan's MILP Layout Optimization module** and the **SimPy Simulation module (`src/simulation/`)**, ensuring alternative layouts (`S1`, `S2`) can be evaluated cleanly without modifying production logic or overwriting `results/S0_baseline/`.
+This contract defines the exact data interface between **Ahmed Hassan's MILP Layout Optimization module** and the **SimPy Simulation module (`flp-simpy-baseline/simpy_baseline/`)**, ensuring alternative layouts (`S1`, `S2`) can be evaluated cleanly without modifying production logic or overwriting `results/S0_baseline/`.
 
 ---
 
