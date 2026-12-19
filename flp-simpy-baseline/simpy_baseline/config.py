@@ -80,6 +80,10 @@ class SimulationConfig:
     # Logging
     verbose_warnings: bool = True
 
+    # Optional final-defense hooks (None by default; zero impact on baseline behavior)
+    event_logger: Any | None = None
+    station_overrides: dict[str, dict[str, Any]] | None = None
+
     @property
     def total_minutes(self) -> float:
         """Total simulation horizon in operating minutes."""

@@ -45,18 +45,21 @@ class TransformerTankFactory:
             welders=welders,
             monitor=self.monitor,
             tie_break=config.welding_tie_break,
+            event_logger=config.event_logger,
         )
 
         self.crane = OverheadCrane(
             env=env,
             monitor=self.monitor,
             capacity=config.crane_capacity,
+            event_logger=config.event_logger,
         )
         self.transport = TransportManager(
             env=env,
             data_pack=data_pack,
             config=config,
             crane=self.crane,
+            event_logger=config.event_logger,
         )
         self.pull_trigger = PullTrigger(env) if config.arrival_scenario == "unlimited_supply" else None
 
@@ -104,6 +107,14 @@ class TransformerTankFactory:
             else:
                 raise ValueError(f"Unknown service_time_mode: {self.config.service_time_mode}")
 
+            cap = cap_map.get(sid, 1)
+            if self.config.station_overrides and sid in self.config.station_overrides:
+                ov = self.config.station_overrides[sid]
+                if "service_time_min" in ov and ov["service_time_min"] is not None:
+                    svc_time = float(ov["service_time_min"])
+                if "capacity" in ov and ov["capacity"] is not None:
+                    cap = int(ov["capacity"])
+
             q_wip = f"{sid}_queue_wip"
             self.monitor.register_wip(q_wip, category="station_queue")
 
@@ -112,8 +123,9 @@ class TransformerTankFactory:
                 station_id=sid,
                 service_time_min=svc_time,
                 monitor=self.monitor,
-                capacity=cap_map.get(sid, 1),
+                capacity=cap,
                 wip_queue_name=q_wip,
+                event_logger=self.config.event_logger,
             )
 
     def print_startup_warnings(self) -> None:

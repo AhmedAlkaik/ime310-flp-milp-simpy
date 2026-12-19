@@ -21,6 +21,7 @@ class StationServer:
         capacity: int = 1,
         wip_queue_name: str | None = None,
         wip_station_name: str | None = None,
+        event_logger: object | None = None,
     ) -> None:
         if service_time_min <= 0:
             raise ValueError(f"Service time for '{station_id}' must be positive, got {service_time_min}.")
@@ -33,6 +34,7 @@ class StationServer:
         self.stat_monitor: StationMonitor = monitor.register_station(station_id, capacity=self.capacity)
         self.wip_queue_name = wip_queue_name
         self.wip_station_name = wip_station_name
+        self.event_logger = event_logger
 
     def process_tank(
         self,
@@ -48,6 +50,8 @@ class StationServer:
             self.monitor.wip_enter(self.wip_queue_name, arrive_t)
         if self.wip_station_name:
             self.monitor.wip_enter(self.wip_station_name, arrive_t)
+        if self.event_logger is not None:
+            self.event_logger.log(arrive_t, "queue_enter", entity_id=tank_id, station_id=self.station_id)
 
         with self.resource.request() as req:
             yield req
@@ -61,9 +65,15 @@ class StationServer:
             self.stat_monitor.record_start(
                 tank_id, arrive_t, start_t, self.monitor.warmup_end, self.monitor.sim_end
             )
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    start_t, "processing_start", entity_id=tank_id, station_id=self.station_id, duration=svc_time
+                )
             yield self.env.timeout(svc_time)
             end_t = self.env.now
             self.stat_monitor.record_end(tank_id, end_t, self.monitor.warmup_end, self.monitor.sim_end)
+            if self.event_logger is not None:
+                self.event_logger.log(end_t, "processing_end", entity_id=tank_id, station_id=self.station_id)
 
         if self.wip_station_name:
             self.monitor.wip_exit(self.wip_station_name, end_t)
@@ -84,6 +94,7 @@ class TankWeldingPool:
         welders: dict[str, StationServer],
         monitor: SimulationMonitor,
         tie_break: str = "ID_ORDER",
+        event_logger: object | None = None,
     ) -> None:
         if not welders:
             raise ValueError("TankWeldingPool requires at least one welder server.")
@@ -91,6 +102,7 @@ class TankWeldingPool:
         self.welders = welders
         self.monitor = monitor
         self.tie_break = tie_break
+        self.event_logger = event_logger
 
         if tie_break == "FASTEST_FIRST":
             ordered_ids = sorted(welders.keys(), key=lambda wid: welders[wid].service_time_min)
@@ -111,6 +123,8 @@ class TankWeldingPool:
         """Wait FCFS for next available welder, process on it, and return (welder_id, wait, svc)."""
         arrive_t = self.env.now
         self.monitor.wip_enter(self.pool_queue_wip, arrive_t)
+        if self.event_logger is not None:
+            self.event_logger.log(arrive_t, "queue_enter", entity_id=tank_id, station_id="tank_welding_pool")
 
         welder_id: str = yield self.available_welders.get()
         start_t = self.env.now
@@ -126,9 +140,17 @@ class TankWeldingPool:
             welder.stat_monitor.record_start(
                 tank_id, arrive_t, start_t, self.monitor.warmup_end, self.monitor.sim_end
             )
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    start_t, "processing_start", entity_id=tank_id, station_id=welder_id, duration=svc_time, pool="tank_welding_pool"
+                )
             yield self.env.timeout(svc_time)
             end_t = self.env.now
             welder.stat_monitor.record_end(tank_id, end_t, self.monitor.warmup_end, self.monitor.sim_end)
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    end_t, "processing_end", entity_id=tank_id, station_id=welder_id, pool="tank_welding_pool"
+                )
 
         self.pool_monitor.record_end(tank_id, end_t, self.monitor.warmup_end, self.monitor.sim_end)
         yield self.available_welders.put(welder_id)
@@ -148,12 +170,14 @@ class OverheadCrane:
         monitor: SimulationMonitor,
         capacity: int = 1,
         resource_id: str = "overhead_crane",
+        event_logger: object | None = None,
     ) -> None:
         self.env = env
         self.resource_id = resource_id
         self.capacity = capacity
         self.resource = simpy.Resource(env, capacity=capacity)
         self.monitor = monitor
+        self.event_logger = event_logger
         self.stat_monitor = monitor.register_station(resource_id, capacity=capacity)
         if "crane_queue_wip" not in monitor.wip:
             monitor.register_wip("crane_queue_wip", category="crane_queue")
@@ -164,6 +188,8 @@ class OverheadCrane:
             raise ValueError(f"Crane duration must be non-negative, got {duration_min}.")
         arrive_t = self.env.now
         self.monitor.wip_enter("crane_queue_wip", arrive_t)
+        if self.event_logger is not None:
+            self.event_logger.log(arrive_t, "crane_wait_start", entity_id=tank_id, station_id=self.resource_id)
 
         with self.resource.request() as req:
             yield req
@@ -173,8 +199,14 @@ class OverheadCrane:
             self.stat_monitor.record_start(
                 tank_id, arrive_t, start_t, self.monitor.warmup_end, self.monitor.sim_end
             )
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    start_t, "crane_move_start", entity_id=tank_id, station_id=self.resource_id, duration=duration_min
+                )
             yield self.env.timeout(duration_min)
             end_t = self.env.now
             self.stat_monitor.record_end(tank_id, end_t, self.monitor.warmup_end, self.monitor.sim_end)
+            if self.event_logger is not None:
+                self.event_logger.log(end_t, "crane_move_end", entity_id=tank_id, station_id=self.resource_id)
 
         return wait_t

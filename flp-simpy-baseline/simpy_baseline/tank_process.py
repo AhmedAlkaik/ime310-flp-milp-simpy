@@ -20,6 +20,8 @@ def run_tank_process(
     cfg = factory.config
     rec = mon.register_entity(tank_id=tank_id, created_time=env.now)
     rec.route_history.append("raw_material_input")
+    if cfg.event_logger is not None:
+        cfg.event_logger.log(env.now, "entity_created", entity_id=tank_id, station_id="raw_material_input")
 
     # 1. Warehouse -> Raw Material Area (raw-material inventory, kept separate from production WIP)
     mon.wip_enter("raw_material_inventory_wip", env.now)
@@ -162,3 +164,5 @@ def run_tank_process(
     rec.completion_time = env.now
     rec.terminal_node = "painted_tanks_storage"
     mon.completed_tank_ids.append(tank_id)
+    if cfg.event_logger is not None:
+        cfg.event_logger.log(env.now, "entity_completed", entity_id=tank_id, station_id="painted_tanks_storage")

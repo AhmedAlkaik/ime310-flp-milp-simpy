@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Factory Flow Lab — From Layout Optimization to Production Capacity</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">Factory Flow Lab</div>
+      <div class="brand-sub">From Layout Optimization to Production Capacity — IME310 Final Defense</div>
+    </div>
+    <div class="header-actions">
+      <div class="segmented" role="tablist">
+        <button id="btnViewFlow" class="seg-btn active" type="button">Production Flow</button>
+        <button id="btnViewLayout" class="seg-btn" type="button">Physical Layout (S1)</button>
+      </div>
+      <button id="btnFullscreen" class="btn ghost" type="button">Fullscreen</button>
+    </div>
+  </header>
+
+  <nav class="guided-bar" aria-label="Guided presentation steps">
+    <button class="step-pill active" data-step="0">1. Observe</button>
+    <button class="step-pill" data-step="1">2. Constraint</button>
+    <button class="step-pill" data-step="2">3. Handling</button>
+    <button class="step-pill" data-step="3">4. Demand</button>
+    <button class="step-pill" data-step="4">5. Laser Upgrade</button>
+    <button class="step-pill" data-step="5">6. Follow Bottleneck</button>
+  </nav>
+
+  <section class="narrative-card">
+    <div class="narrative-left">
+      <div class="narrative-step-label" id="narrativeLabel">Step 1 — Observe the factory</div>
+      <div class="narrative-question" id="narrativeQuestion">How does a transformer tank move through the line?</div>
+      <div class="narrative-caption" id="narrativeCaption">Jobs flow sequentially from Fin Folding through Rib Welding, Assembly, the 3-server Welding Pool, Shot Blasting, Testing, and Painting to Painted Tanks Storage.</div>
+    </div>
+    <div class="narrative-right">
+      <span class="badge" id="sourceBadge">PRECOMPUTED SIMPY RUN</span>
+      <span class="badge subtle" id="assumptionBadge">Unbounded Queues · 1 Entity = 1 Tank</span>
+    </div>
+  </section>
+
+  <section class="kpi-strip">
+    <div class="kpi">
+      <div class="kpi-label">Completed (Replay)</div>
+      <div class="kpi-val teal" id="kpiReplayDone">0</div>
+      <div class="kpi-sub" id="kpiSimTime">t = 0.0 min</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Monthly Output (364 h)</div>
+      <div class="kpi-val navy" id="kpiMonthlyOut">419</div>
+      <div class="kpi-sub">tanks / month</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Current / Avg WIP</div>
+      <div class="kpi-val amber" id="kpiWip">0 / 9.6</div>
+      <div class="kpi-sub">tanks in system</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Avg Cycle Time</div>
+      <div class="kpi-val navy" id="kpiCT">502.5 min</div>
+      <div class="kpi-sub">production CT</div>
+    </div>
+    <div class="kpi kpi-bn">
+      <div class="kpi-label">Current Bottleneck</div>
+      <div class="kpi-val red" id="kpiBN">Fin Folding</div>
+      <div class="kpi-sub" id="kpiBNUtil">100.0% util</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Selected Station</div>
+      <div class="kpi-val navy" id="kpiSelUtil">100.0%</div>
+      <div class="kpi-sub" id="kpiSelName">fin_folding</div>
+    </div>
+  </section>
+
+  <main class="stage-wrap">
+    <div id="flowView" class="stage-view active">
+      <svg id="flowSvg" viewBox="0 0 1280 430" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+    <div id="layoutView" class="stage-view">
+      <svg id="layoutSvg" viewBox="0 0 900 440" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="layout-note">
+        Actual MILP <code>S1_Fixed_0m.csv</code> coordinates (140m × 570m factory, rotated horizontally for projector aspect ratio).
+        Restricted T-shaped aisle shown in gray. Transport lines show centroid-to-centroid paths — not confirmed physical aisle routing.
+      </div>
+    </div>
+    <div class="legend">
+      <span><i class="dot teal"></i>Processing</span>
+      <span><i class="dot amber"></i>Waiting / Transport</span>
+      <span><i class="dot red"></i>Bottleneck</span>
+      <span><i class="dot gray"></i>Idle</span>
+      <span><i class="dot done"></i>Completed</span>
+    </div>
+  </main>
+
+  <section class="controls">
+    <div class="ctrl-group">
+      <button id="btnPlay" class="btn primary" type="button">Play</button>
+      <button id="btnPause" class="btn" type="button">Pause</button>
+      <button id="btnStep" class="btn" type="button">Step</button>
+      <button id="btnReset" class="btn" type="button">Reset</button>
+      <label class="inline-lbl">Speed
+        <select id="selSpeed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+          <option value="4">4×</option>
+          <option value="8">8×</option>
+        </select>
+      </label>
+    </div>
+    <div class="ctrl-scrubber">
+      <input id="scrubber" type="range" min="0" max="100" value="0" />
+      <span id="eventCounter">0 / 0 events</span>
+    </div>
+    <div class="ctrl-group">
+      <button id="btnLaser" class="btn accent" type="button">Apply Laser Upgrade (39.03m)</button>
+      <button id="btnImproveBN" class="btn warn" type="button">Improve Current Bottleneck</button>
+      <button id="btnRestore" class="btn ghost" type="button">Restore Baseline</button>
+    </div>
+  </section>
+
+  <section class="controls secondary">
+    <div class="ctrl-group">
+      <span class="mini-label">Live What-If Controls:</span>
+      <label class="inline-lbl">Handling Speed
+        <select id="selHandling">
+          <option value="10">10 m/min</option>
+          <option value="25">25 m/min</option>
+          <option value="40" selected>40 m/min</option>
+        </select>
+      </label>
+      <label class="inline-lbl">Demand
+        <select id="selDemand">
+          <option value="unlimited_supply" selected>Unlimited (Capacity Test)</option>
+          <option value="charter_530_per_month">530 tanks/mo (Stress)</option>
+        </select>
+      </label>
+      <label class="inline-lbl checkbox-lbl">
+        <input id="chkCrane" type="checkbox" /> Shared Crane (D4→D5, D5→D6)
+      </label>
+      <button id="btnRunLive" class="btn small" type="button">Run Live SimPy</button>
+      <button id="btnTogglePaint" class="btn small ghost" type="button">Expand Painting (D9)</button>
+    </div>
+  </section>
+
+  <details class="tech-panel">
+    <summary>Technical Inspector — Station Capacities, Utilization &amp; Provenance</summary>
+    <div class="tech-grid">
+      <div>
+        <h4>Active Station Metrics (364 h Measurement Window)</h4>
+        <table id="stationTable">
+          <thead>
+            <tr>
+              <th>Station</th>
+              <th>Cap.</th>
+              <th>Svc (min)</th>
+              <th>Nom. Cap/mo</th>
+              <th>Util %</th>
+              <th>Avg Wait (min)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div>
+        <h4>Model Assumptions &amp; Limitations</h4>
+        <ul class="assumptions-list">
+          <li><strong>Clock:</strong> 364 h/mo (2×7h×26d); 140 h warm-up additional to measurement.</li>
+          <li><strong>Fin Folding Discrepancy:</strong> Our baseline uses Table 4 (<code>52.2 min</code>). Paper's laser study cites <code>53.38 → 39.03 min</code>.</li>
+          <li><strong>Parallel Welding Pool:</strong> <code>welding_1/2/3</code> share FCFS queue; theoretical sum = <code>482.7 tanks/mo</code>.</li>
+          <li><strong>Unmapped/Disabled:</strong> <code>spot_welding</code> excluded; rust/defect rework disabled (<code>p=0</code>).</li>
+          <li><strong>Buffers:</strong> Unbounded queues (<code>no blocking modeled</code>).</li>
+          <li><strong>Prototype Status:</strong> Decision-support prototype driven by real SimPy events, not a real-time digital twin.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <script src="app.js"></script>
+</body>
+</html>

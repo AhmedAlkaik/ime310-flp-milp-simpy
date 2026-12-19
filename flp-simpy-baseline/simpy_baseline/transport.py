@@ -33,10 +33,12 @@ class TransportManager:
         data_pack: BaselineDataPack,
         config: SimulationConfig,
         crane: OverheadCrane | None = None,
+        event_logger: object | None = None,
     ) -> None:
         self.env = env
         self.config = config
         self.crane = crane
+        self.event_logger = event_logger
 
         self.links: dict[tuple[str, str], TransportLinkData] = {}
         for _, row in data_pack.transport_links.iterrows():
@@ -109,6 +111,17 @@ class TransportManager:
             delay = self._link_delay(pair)
             if delay <= 0.0:
                 continue
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    self.env.now,
+                    "transport_start",
+                    entity_id=tank_id,
+                    from_node=from_node,
+                    to_node=to_node,
+                    duration=delay,
+                    link=f"{pair[0]}->{pair[1]}",
+                    crane=(pair in self.config.crane_required_links),
+                )
             if pair in self.config.crane_required_links:
                 if self.crane is None:
                     raise RuntimeError(f"Crane required for {pair} but OverheadCrane is not configured.")
@@ -117,4 +130,13 @@ class TransportManager:
             else:
                 yield self.env.timeout(delay)
                 total_time += delay
+            if self.event_logger is not None:
+                self.event_logger.log(
+                    self.env.now,
+                    "transport_end",
+                    entity_id=tank_id,
+                    from_node=from_node,
+                    to_node=to_node,
+                    link=f"{pair[0]}->{pair[1]}",
+                )
         return total_time
