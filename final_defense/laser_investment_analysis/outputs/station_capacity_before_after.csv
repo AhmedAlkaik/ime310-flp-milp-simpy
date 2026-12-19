@@ -1,0 +1,16 @@
+station_id,resource_type,servers,service_time_before_min,nominal_cap_before,service_time_after_laser_min,nominal_cap_after_laser,delta_capacity
+fin_folding,single_station,1,52.2,418.39,39.03,559.57,141.18
+rib_welding,single_station,1,50.1,435.93,50.1,435.93,0.0
+assembly,single_station,1,36.8035,593.42,36.8035,593.42,0.0
+shot_blasting,single_station,1,46.2,472.73,46.2,472.73,0.0
+testing,single_station,1,27.3,800.0,27.3,800.0,0.0
+washing_mc,single_station,1,3.5587,6137.07,3.5587,6137.07,0.0
+furnace,single_station,1,12.1875,1792.0,12.1875,1792.0,0.0
+first_powder_coating,single_station,1,3.9488,5530.79,3.9488,5530.79,0.0
+chemical_treatment_1,single_station,1,29.7375,734.43,29.7375,734.43,0.0
+second_powder_coating,single_station,1,3.8512,5670.96,3.8512,5670.96,0.0
+chemical_treatment_2,single_station,1,29.7375,734.43,29.7375,734.43,0.0
+welding_1,parallel_pool_member,1,179.5322,121.65,179.5322,121.65,0.0
+welding_2,parallel_pool_member,1,181.0667,120.62,181.0667,120.62,0.0
+welding_3,parallel_pool_member,1,90.8299,240.45,90.8299,240.45,0.0
+tank_welding_pool,heterogeneous_pool_total,3,135.7316,482.72,135.7316,482.72,0.0

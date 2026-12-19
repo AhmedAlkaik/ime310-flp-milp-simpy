@@ -1,0 +1,11 @@
+name,arrival_scenario,warmup_hours,measurement_hours,total_hours,fin_folding_time_min,fin_folding_nominal_cap,throughput_meas,total_completed,total_created,final_wip,entity_conservation_ok,avg_wip,avg_system_ct_min,avg_prod_ct_min,analytical_ceiling_station,analytical_ceiling_cap,station_overrides
+exp_a_baseline_52_2,unlimited_supply,140.0,364.0,504.0,52.2,418.39,419,571,581,9,False,9.6239,514.23,502.5,fin_folding,418.39,{}
+exp_b_laser_39_03,unlimited_supply,140.0,364.0,504.0,39.03,559.57,436,595,776,181,True,118.9441,4654.58,4642.85,rib_welding,435.93,{'fin_folding': {'service_time_min': 39.03}}
+exp_c_rib_welding_x2,unlimited_supply,140.0,364.0,504.0,39.03,559.57,472,644,776,132,True,87.8127,3438.41,3426.68,shot_blasting,472.73,"{'fin_folding': {'service_time_min': 39.03}, 'rib_welding': {'capacity': 2}}"
+exp_d_shot_blasting_x2,unlimited_supply,140.0,364.0,504.0,39.03,559.57,483,659,776,117,True,78.7097,3085.75,3074.02,tank_welding_pool,482.72,"{'fin_folding': {'service_time_min': 39.03}, 'rib_welding': {'capacity': 2}, 'shot_blasting': {'capacity': 2}}"
+exp_e_welding_pool_plus_w1,unlimited_supply,140.0,364.0,504.0,39.03,559.57,483,659,776,117,True,78.7097,3085.75,3074.02,fin_folding,559.57,"{'fin_folding': {'service_time_min': 39.03}, 'rib_welding': {'capacity': 2}, 'shot_blasting': {'capacity': 2}, 'welding_1': {'capacity': 2}}"
+sensitivity_paper_base_53_38,unlimited_supply,140.0,364.0,504.0,53.38,409.14,409,558,568,10,True,9.4669,516.94,505.21,fin_folding,409.14,{'fin_folding': {'service_time_min': 53.38}}
+sensitivity_delta_37_85,unlimited_supply,140.0,364.0,504.0,37.85,577.01,436,595,800,205,True,134.334,5096.49,5084.76,rib_welding,435.93,{'fin_folding': {'service_time_min': 37.85}}
+policy_baseline_530,charter_530_per_month,140.0,364.0,504.0,52.2,418.39,419,571,734,163,True,107.5205,4442.03,4430.3,fin_folding,418.39,{}
+policy_laser_530,charter_530_per_month,140.0,364.0,504.0,39.03,559.57,436,595,734,139,True,92.1034,3807.45,3795.72,rib_welding,435.93,{'fin_folding': {'service_time_min': 39.03}}
+warmup_0h_laser_364h,unlimited_supply,0.0,364.0,364.0,39.03,559.57,427,427,561,133,False,71.3135,2845.11,2833.38,rib_welding,435.93,{'fin_folding': {'service_time_min': 39.03}}

@@ -20,7 +20,8 @@
 1. **Input Time Basis:** Our verified baseline uses Table 4's `52.2 min` (`0.87 h`), whereas the paper's activity study cites `53.38 → 39.03 min`.
 2. **Downstream Constraint (`rib_welding`):** At `50.1 min/tank`, a single Rib Welding station has a theoretical ceiling of `21,840 / 50.1 = 435.9 tanks/month`.
 3. **Parallel Welding Pool Ceiling:** Even after expanding Rib Welding and Shot Blasting, the 3-server welding pool (`welding_1/2/3`) has a nominal sum of `482.7 tanks/month`.
-4. **Recommendation:** Do **not** assume a single-station investment reaches `530+ tanks/month`. Plan phased capacity upgrades across **Fin Folding → Rib Welding → Shot Blasting → Welding Pool**.
+4. **Perturbation-Verified Diagnosis:** Utilization-only sorting falsely flags `fin_folding` after Shot Blasting ×2; controlled `+1 server` perturbation tests confirm that `fin_folding` yields `+0` throughput gain there. See [laser_investment_analysis/RESULTS.md](laser_investment_analysis/RESULTS.md) for the full extension, 7 figures, and sensitivity analysis.
+5. **Recommendation:** Do **not** assume a single-station investment reaches `534 tanks/month` (the paper's Figure 23 finished-tank count). Plan phased capacity upgrades across **Fin Folding → Rib Welding → Shot Blasting → Welding Pool**.
 
 ---
 

@@ -1,0 +1,1935 @@
+{
+  "paper_reference": {
+    "doi": "10.3390/asi9070156",
+    "reported_finished_tanks": 534,
+    "reported_rib_welding_units": 541,
+    "reported_fin_folding_units": 541,
+    "reported_spot_welding_units": 541,
+    "machine_cost_usd_excl_install": 1525000.0,
+    "projected_annual_revenue_usd": 451200.0,
+    "implied_rib_welding_min_per_unit_for_541": 40.37,
+    "implied_shot_blasting_min_per_unit_for_534": 40.9
+  },
+  "investment_comparison": {
+    "baseline_throughput_364h": 419,
+    "laser_only_throughput_364h": 436,
+    "absolute_gain_units_per_month": 17,
+    "percentage_gain_pct": 4.06,
+    "annualized_additional_units_12mo": 204,
+    "gap_to_paper_534_units": 98,
+    "shortfall_vs_paper_pct": 18.35,
+    "after_rib_x2_throughput_364h": 472,
+    "after_shot_blasting_x2_throughput_364h": 483,
+    "after_welding_w1_x2_throughput_364h": 483
+  },
+  "diagnoses": {
+    "exp_a_baseline": {
+      "primary_constraint": "fin_folding",
+      "diagnosis_type": "CONFIRMED_SYSTEM_CONSTRAINT",
+      "perturbations": [
+        {
+          "candidate": "fin_folding",
+          "reference_throughput": 419,
+          "perturbed_throughput": 436,
+          "delta_throughput": 17,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "CONFIRMED_SYSTEM_CONSTRAINT"
+        },
+        {
+          "candidate": "rib_welding",
+          "reference_throughput": 419,
+          "perturbed_throughput": 419,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 95.97,
+          "reference_avg_wait_min": 0.0,
+          "classification": "HIGHLY_UTILIZED_NON_LIMITING"
+        },
+        {
+          "candidate": "shot_blasting",
+          "reference_throughput": 419,
+          "perturbed_throughput": 418,
+          "delta_throughput": -1,
+          "reference_utilization_pct": 88.51,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "assembly",
+          "reference_throughput": 419,
+          "perturbed_throughput": 419,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 70.49,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "testing",
+          "reference_throughput": 419,
+          "perturbed_throughput": 419,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 52.34,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w1",
+          "reference_throughput": 419,
+          "perturbed_throughput": 419,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w3",
+          "reference_throughput": 419,
+          "perturbed_throughput": 419,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        }
+      ]
+    },
+    "exp_b_laser": {
+      "primary_constraint": "rib_welding",
+      "diagnosis_type": "CONFIRMED_SYSTEM_CONSTRAINT",
+      "perturbations": [
+        {
+          "candidate": "fin_folding",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "HIGHLY_UTILIZED_NON_LIMITING"
+        },
+        {
+          "candidate": "rib_welding",
+          "reference_throughput": 436,
+          "perturbed_throughput": 472,
+          "delta_throughput": 36,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "CONFIRMED_SYSTEM_CONSTRAINT"
+        },
+        {
+          "candidate": "shot_blasting",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 92.21,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "assembly",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 73.46,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "testing",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 54.5,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w1",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w3",
+          "reference_throughput": 436,
+          "perturbed_throughput": 436,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        }
+      ]
+    },
+    "exp_c_rib_x2": {
+      "primary_constraint": "shot_blasting",
+      "diagnosis_type": "CONFIRMED_SYSTEM_CONSTRAINT",
+      "perturbations": [
+        {
+          "candidate": "fin_folding",
+          "reference_throughput": 472,
+          "perturbed_throughput": 473,
+          "delta_throughput": 1,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "HIGHLY_UTILIZED_NON_LIMITING"
+        },
+        {
+          "candidate": "rib_welding",
+          "reference_throughput": 472,
+          "perturbed_throughput": 472,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 64.19,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "shot_blasting",
+          "reference_throughput": 472,
+          "perturbed_throughput": 483,
+          "delta_throughput": 11,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "CONFIRMED_SYSTEM_CONSTRAINT"
+        },
+        {
+          "candidate": "assembly",
+          "reference_throughput": 472,
+          "perturbed_throughput": 472,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 94.3,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "testing",
+          "reference_throughput": 472,
+          "perturbed_throughput": 472,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 59.09,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w1",
+          "reference_throughput": 472,
+          "perturbed_throughput": 472,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w3",
+          "reference_throughput": 472,
+          "perturbed_throughput": 472,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        }
+      ]
+    },
+    "exp_d_shot_x2": {
+      "primary_constraint": "NONE_OR_DEMAND_LIMITED",
+      "diagnosis_type": "INCONCLUSIVE",
+      "perturbations": [
+        {
+          "candidate": "fin_folding",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 100.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "HIGHLY_UTILIZED_NON_LIMITING"
+        },
+        {
+          "candidate": "rib_welding",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 64.19,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "shot_blasting",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 51.06,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "assembly",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 94.3,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "testing",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 60.35,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w1",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        },
+        {
+          "candidate": "tank_welding_pool_w3",
+          "reference_throughput": 483,
+          "perturbed_throughput": 483,
+          "delta_throughput": 0,
+          "reference_utilization_pct": 0.0,
+          "reference_avg_wait_min": 0.0,
+          "classification": "NON_LIMITING"
+        }
+      ]
+    }
+  },
+  "experiments": [
+    {
+      "name": "exp_a_baseline_52_2",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 52.2,
+      "fin_folding_nominal_cap": 418.39,
+      "throughput_meas": 419,
+      "total_completed": 571,
+      "total_created": 581,
+      "final_wip": 9,
+      "entity_conservation_ok": false,
+      "avg_wip": 9.6239,
+      "avg_system_ct_min": 514.23,
+      "avg_prod_ct_min": 502.5,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 418.39,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 6.8111,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 23.3259,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.5577,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 57.0086,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.3709,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 56.9323,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 95.9712,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 70.4891,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 85.9289,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 52.3434,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 88.511,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 86.7937,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 86.9582,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {}
+    },
+    {
+      "name": "exp_b_laser_39_03",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 436,
+      "total_completed": 595,
+      "total_created": 776,
+      "final_wip": 181,
+      "entity_conservation_ok": true,
+      "avg_wip": 118.9441,
+      "avg_system_ct_min": 4654.58,
+      "avg_prod_ct_min": 4642.85,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.1044,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 24.3139,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.8831,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3661,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.6883,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3496,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 73.4557,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.5852,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 54.5,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 92.2143,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.3576,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.6471,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        }
+      }
+    },
+    {
+      "name": "exp_c_rib_welding_x2",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 472,
+      "total_completed": 644,
+      "total_created": 776,
+      "final_wip": 132,
+      "entity_conservation_ok": true,
+      "avg_wip": 87.8127,
+      "avg_system_ct_min": 3438.41,
+      "avg_prod_ct_min": 3426.68,
+      "analytical_ceiling_station": "shot_blasting",
+      "analytical_ceiling_cap": 472.73,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.6963,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 26.3951,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.5521,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 64.3463,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.3407,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 64.4002,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 64.1923,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 94.3012,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.0948,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        },
+        "rib_welding": {
+          "capacity": 2
+        }
+      }
+    },
+    {
+      "name": "exp_d_shot_blasting_x2",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 483,
+      "total_completed": 659,
+      "total_created": 776,
+      "final_wip": 117,
+      "entity_conservation_ok": true,
+      "avg_wip": 78.7097,
+      "avg_system_ct_min": 3085.75,
+      "avg_prod_ct_min": 3074.02,
+      "analytical_ceiling_station": "tank_welding_pool",
+      "analytical_ceiling_cap": 482.72,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.8775,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 27.0078,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.7329,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 65.7352,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.4994,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 65.7209,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 64.1923,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 94.3012,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 60.3495,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 51.0588,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        },
+        "rib_welding": {
+          "capacity": 2
+        },
+        "shot_blasting": {
+          "capacity": 2
+        }
+      }
+    },
+    {
+      "name": "exp_e_welding_pool_plus_w1",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 483,
+      "total_completed": 659,
+      "total_created": 776,
+      "final_wip": 117,
+      "entity_conservation_ok": true,
+      "avg_wip": 78.7097,
+      "avg_system_ct_min": 3085.75,
+      "avg_prod_ct_min": 3074.02,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 559.57,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.8775,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 27.0078,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.7329,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 65.7352,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 8.4994,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 65.7209,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 64.1923,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 94.3012,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 50.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 60.3495,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 51.0588,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        },
+        "rib_welding": {
+          "capacity": 2
+        },
+        "shot_blasting": {
+          "capacity": 2
+        },
+        "welding_1": {
+          "capacity": 2
+        }
+      }
+    },
+    {
+      "name": "sensitivity_paper_base_53_38",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 53.38,
+      "fin_folding_nominal_cap": 409.14,
+      "throughput_meas": 409,
+      "total_completed": 558,
+      "total_created": 568,
+      "final_wip": 10,
+      "entity_conservation_ok": true,
+      "avg_wip": 9.4669,
+      "avg_system_ct_min": 516.94,
+      "avg_prod_ct_min": 505.21,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 409.14,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 6.6644,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 22.8255,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.395,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 55.6897,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.2194,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 55.7501,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 93.8575,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 68.9495,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 83.971,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 51.125,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 86.5868,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 84.8432,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 85.1202,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 53.38
+        }
+      }
+    },
+    {
+      "name": "sensitivity_delta_37_85",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 37.85,
+      "fin_folding_nominal_cap": 577.01,
+      "throughput_meas": 436,
+      "total_completed": 595,
+      "total_created": 800,
+      "final_wip": 205,
+      "entity_conservation_ok": true,
+      "avg_wip": 134.334,
+      "avg_system_ct_min": 5096.49,
+      "avg_prod_ct_min": 5084.76,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.1044,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 24.3139,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.8831,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3661,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.6883,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3496,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 73.4557,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.5852,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 54.5,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 92.2143,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.363,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.6471,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 37.85
+        }
+      }
+    },
+    {
+      "name": "policy_baseline_530",
+      "arrival_scenario": "charter_530_per_month",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 52.2,
+      "fin_folding_nominal_cap": 418.39,
+      "throughput_meas": 419,
+      "total_completed": 571,
+      "total_created": 734,
+      "final_wip": 163,
+      "entity_conservation_ok": true,
+      "avg_wip": 107.5205,
+      "avg_system_ct_min": 4442.03,
+      "avg_prod_ct_min": 4430.3,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 418.39,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 6.8111,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 23.3259,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.5577,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 57.0086,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.3709,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 56.9323,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 95.9712,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 70.4891,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 85.9289,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 52.3434,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 88.511,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 86.7937,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 86.9582,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {}
+    },
+    {
+      "name": "policy_laser_530",
+      "arrival_scenario": "charter_530_per_month",
+      "warmup_hours": 140.0,
+      "measurement_hours": 364.0,
+      "total_hours": 504.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 436,
+      "total_completed": 595,
+      "total_created": 734,
+      "final_wip": 139,
+      "entity_conservation_ok": true,
+      "avg_wip": 92.1034,
+      "avg_system_ct_min": 3807.45,
+      "avg_prod_ct_min": 3795.72,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.1044,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 24.3139,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.8831,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3661,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.6883,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 59.3496,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 100.0,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 73.4557,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.5852,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 54.5,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 92.2143,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.3576,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.6471,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 94.7158,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        }
+      }
+    },
+    {
+      "name": "warmup_0h_laser_364h",
+      "arrival_scenario": "unlimited_supply",
+      "warmup_hours": 0.0,
+      "measurement_hours": 364.0,
+      "total_hours": 364.0,
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_meas": 427,
+      "total_completed": 427,
+      "total_created": 561,
+      "final_wip": 133,
+      "entity_conservation_ok": false,
+      "avg_wip": 71.3135,
+      "avg_system_ct_min": 2845.11,
+      "avg_prod_ct_min": 2833.38,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "station_metrics": {
+        "washing_mc": {
+          "completed_measurement": 0,
+          "utilization_pct": 6.9903,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "furnace": {
+          "completed_measurement": 0,
+          "utilization_pct": 23.9397,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "first_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.7566,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 58.2968,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "second_powder_coating": {
+          "completed_measurement": 0,
+          "utilization_pct": 7.5472,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "chemical_treatment_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 58.2183,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "spot_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": NaN,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "rib_welding": {
+          "completed_measurement": 0,
+          "utilization_pct": 99.7676,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "assembly": {
+          "completed_measurement": 0,
+          "utilization_pct": 73.1192,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_1": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.2169,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "testing": {
+          "completed_measurement": 0,
+          "utilization_pct": 53.6294,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "shot_blasting": {
+          "completed_measurement": 0,
+          "utilization_pct": 90.9889,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_2": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.5385,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "welding_3": {
+          "completed_measurement": 0,
+          "utilization_pct": 89.6237,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        },
+        "fin_folding": {
+          "completed_measurement": 0,
+          "utilization_pct": 99.9463,
+          "avg_wait_time_min": 0.0,
+          "avg_queue_length": 0.0,
+          "max_queue_length": 0
+        }
+      },
+      "station_overrides": {
+        "fin_folding": {
+          "service_time_min": 39.03
+        }
+      }
+    }
+  ],
+  "sensitivity_sweep": [
+    {
+      "fin_folding_time_min": 60.0,
+      "fin_folding_nominal_cap": 364.0,
+      "throughput_364h": 364,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 364.0,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 83.5,
+      "shot_blasting_util_pct": 77.0,
+      "avg_wip": 8.6981,
+      "final_wip": 8,
+      "avg_prod_ct_min": 521.88
+    },
+    {
+      "fin_folding_time_min": 53.38,
+      "fin_folding_nominal_cap": 409.14,
+      "throughput_364h": 409,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 409.14,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 93.8575,
+      "shot_blasting_util_pct": 86.5868,
+      "avg_wip": 9.4669,
+      "final_wip": 10,
+      "avg_prod_ct_min": 505.21
+    },
+    {
+      "fin_folding_time_min": 52.2,
+      "fin_folding_nominal_cap": 418.39,
+      "throughput_364h": 419,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 418.39,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 95.9712,
+      "shot_blasting_util_pct": 88.511,
+      "avg_wip": 9.6239,
+      "final_wip": 9,
+      "avg_prod_ct_min": 502.5
+    },
+    {
+      "fin_folding_time_min": 50.1,
+      "fin_folding_nominal_cap": 435.93,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "fin_folding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 9.9228,
+      "final_wip": 10,
+      "avg_prod_ct_min": 497.13
+    },
+    {
+      "fin_folding_time_min": 48.0,
+      "fin_folding_nominal_cap": 455.0,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 26.7317,
+      "final_wip": 36,
+      "avg_prod_ct_min": 1283.58
+    },
+    {
+      "fin_folding_time_min": 46.2,
+      "fin_folding_nominal_cap": 472.73,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 42.3584,
+      "final_wip": 61,
+      "avg_prod_ct_min": 1957.68
+    },
+    {
+      "fin_folding_time_min": 45.0,
+      "fin_folding_nominal_cap": 485.33,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 53.4727,
+      "final_wip": 78,
+      "avg_prod_ct_min": 2407.08
+    },
+    {
+      "fin_folding_time_min": 42.0,
+      "fin_folding_nominal_cap": 520.0,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 84.0421,
+      "final_wip": 126,
+      "avg_prod_ct_min": 3530.58
+    },
+    {
+      "fin_folding_time_min": 39.03,
+      "fin_folding_nominal_cap": 559.57,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 118.9441,
+      "final_wip": 181,
+      "avg_prod_ct_min": 4642.85
+    },
+    {
+      "fin_folding_time_min": 37.85,
+      "fin_folding_nominal_cap": 577.01,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 134.334,
+      "final_wip": 205,
+      "avg_prod_ct_min": 5084.76
+    },
+    {
+      "fin_folding_time_min": 35.0,
+      "fin_folding_nominal_cap": 624.0,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 175.7907,
+      "final_wip": 270,
+      "avg_prod_ct_min": 6152.08
+    },
+    {
+      "fin_folding_time_min": 30.0,
+      "fin_folding_nominal_cap": 728.0,
+      "throughput_364h": 436,
+      "analytical_ceiling_station": "rib_welding",
+      "analytical_ceiling_cap": 435.93,
+      "fin_folding_util_pct": 100.0,
+      "rib_welding_util_pct": 100.0,
+      "shot_blasting_util_pct": 92.2143,
+      "avg_wip": 267.5791,
+      "final_wip": 414,
+      "avg_prod_ct_min": 8024.58
+    }
+  ],
+  "station_capacity_before_after": [
+    {
+      "station_id": "fin_folding",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 52.2,
+      "nominal_cap_before": 418.39,
+      "service_time_after_laser_min": 39.03,
+      "nominal_cap_after_laser": 559.57,
+      "delta_capacity": 141.18
+    },
+    {
+      "station_id": "rib_welding",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 50.1,
+      "nominal_cap_before": 435.93,
+      "service_time_after_laser_min": 50.1,
+      "nominal_cap_after_laser": 435.93,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "assembly",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 36.8035,
+      "nominal_cap_before": 593.42,
+      "service_time_after_laser_min": 36.8035,
+      "nominal_cap_after_laser": 593.42,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "shot_blasting",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 46.2,
+      "nominal_cap_before": 472.73,
+      "service_time_after_laser_min": 46.2,
+      "nominal_cap_after_laser": 472.73,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "testing",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 27.3,
+      "nominal_cap_before": 800.0,
+      "service_time_after_laser_min": 27.3,
+      "nominal_cap_after_laser": 800.0,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "washing_mc",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 3.5587,
+      "nominal_cap_before": 6137.07,
+      "service_time_after_laser_min": 3.5587,
+      "nominal_cap_after_laser": 6137.07,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "furnace",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 12.1875,
+      "nominal_cap_before": 1792.0,
+      "service_time_after_laser_min": 12.1875,
+      "nominal_cap_after_laser": 1792.0,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "first_powder_coating",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 3.9488,
+      "nominal_cap_before": 5530.79,
+      "service_time_after_laser_min": 3.9488,
+      "nominal_cap_after_laser": 5530.79,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "chemical_treatment_1",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 29.7375,
+      "nominal_cap_before": 734.43,
+      "service_time_after_laser_min": 29.7375,
+      "nominal_cap_after_laser": 734.43,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "second_powder_coating",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 3.8512,
+      "nominal_cap_before": 5670.96,
+      "service_time_after_laser_min": 3.8512,
+      "nominal_cap_after_laser": 5670.96,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "chemical_treatment_2",
+      "resource_type": "single_station",
+      "servers": 1,
+      "service_time_before_min": 29.7375,
+      "nominal_cap_before": 734.43,
+      "service_time_after_laser_min": 29.7375,
+      "nominal_cap_after_laser": 734.43,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "welding_1",
+      "resource_type": "parallel_pool_member",
+      "servers": 1,
+      "service_time_before_min": 179.5322,
+      "nominal_cap_before": 121.65,
+      "service_time_after_laser_min": 179.5322,
+      "nominal_cap_after_laser": 121.65,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "welding_2",
+      "resource_type": "parallel_pool_member",
+      "servers": 1,
+      "service_time_before_min": 181.0667,
+      "nominal_cap_before": 120.62,
+      "service_time_after_laser_min": 181.0667,
+      "nominal_cap_after_laser": 120.62,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "welding_3",
+      "resource_type": "parallel_pool_member",
+      "servers": 1,
+      "service_time_before_min": 90.8299,
+      "nominal_cap_before": 240.45,
+      "service_time_after_laser_min": 90.8299,
+      "nominal_cap_after_laser": 240.45,
+      "delta_capacity": 0.0
+    },
+    {
+      "station_id": "tank_welding_pool",
+      "resource_type": "heterogeneous_pool_total",
+      "servers": 3,
+      "service_time_before_min": 135.7316,
+      "nominal_cap_before": 482.72,
+      "service_time_after_laser_min": 135.7316,
+      "nominal_cap_after_laser": 482.72,
+      "delta_capacity": 0.0
+    }
+  ]
+}
