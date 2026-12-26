@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+<title id="title">IME 310 project outcomes</title>
+<desc id="desc">Landscape rendering of the 40 m/min MILP layout and SimPy bottleneck migration results from the committed CSV files.</desc>
+<rect width="1200" height="590" rx="20" fill="#f6f8fb"/>
+<rect x="0" y="0" width="1200" height="112" rx="20" fill="#102c46"/>
+<rect x="0" y="92" width="1200" height="20" fill="#102c46"/>
+<text x="30.00" y="33.00" fill="#a5d6d4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start">IME 310  /  E-JUST   |   FINAL DEFENSE</text>
+<text x="30.00" y="75.00" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="start">Facility Layout &amp; Material Flow Optimization</text>
+<text x="1170.00" y="76.00" fill="#d7e8f5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end">Transformer tank manufacturing</text>
+<text x="31.00" y="143.00" fill="#287c75" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start">01  /  OPTIMIZED FACILITY LAYOUT</text>
+<text x="31.00" y="172.00" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start">4,347.65 EGP  ·  Model optimum at assumed 40 m/min</text>
+<rect x="34.00" y="190.00" width="1128.60" height="277.20" rx="0" fill="#ffffff" stroke="#8e9ca8" stroke-width="1.2"/>
+<rect x="34.00" y="298.90" width="1128.60" height="39.60" rx="0" fill="#e2e8ef" stroke="#abb7c3" stroke-width="1.2"/>
+<rect x="232.00" y="190.00" width="39.60" height="277.20" rx="0" fill="#e2e8ef" stroke="#abb7c3" stroke-width="1.2"/>
+<rect x="757.71" y="213.82" width="341.75" height="85.08" rx="2" fill="#bbd5ed" stroke="#526778" stroke-width="1.2"/>
+<text x="928.58" y="245.36" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D1</text>
+<text x="928.58" y="260.36" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Raw material</text>
+<text x="928.58" y="273.36" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">area</text>
+<rect x="843.15" y="342.98" width="170.87" height="85.08" rx="2" fill="#f7d292" stroke="#526778" stroke-width="1.2"/>
+<text x="928.58" y="374.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D2</text>
+<text x="928.58" y="389.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Fin folding &amp;</text>
+<text x="928.58" y="402.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">rib welding</text>
+<rect x="767.71" y="338.50" width="75.44" height="94.05" rx="2" fill="#d5d9e5" stroke="#526778" stroke-width="1.2"/>
+<text x="805.43" y="374.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D3</text>
+<text x="805.43" y="389.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Welded</text>
+<text x="805.43" y="402.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">ribs</text>
+<rect x="616.24" y="338.50" width="151.47" height="94.05" rx="2" fill="#a9d7cd" stroke="#526778" stroke-width="1.2"/>
+<text x="691.97" y="374.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D4</text>
+<text x="691.97" y="389.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Tank</text>
+<text x="691.97" y="402.52" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">assembly</text>
+<rect x="464.77" y="338.50" width="151.47" height="94.05" rx="2" fill="#c5b9e8" stroke="#526778" stroke-width="1.2"/>
+<text x="540.50" y="374.53" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D5</text>
+<text x="540.50" y="389.53" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Welding</text>
+<text x="540.50" y="402.53" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">area</text>
+<rect x="464.77" y="204.85" width="151.47" height="94.05" rx="2" fill="#eeb9ab" stroke="#526778" stroke-width="1.2"/>
+<text x="540.50" y="240.87" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D6</text>
+<text x="540.50" y="255.87" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Shot</text>
+<text x="540.50" y="268.87" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">blasting</text>
+<rect x="271.60" y="203.86" width="193.17" height="95.04" rx="2" fill="#cde0a6" stroke="#526778" stroke-width="1.2"/>
+<text x="368.18" y="240.38" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D7</text>
+<text x="368.18" y="255.38" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Testing</text>
+<text x="368.18" y="268.38" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">waiting</text>
+<rect x="271.60" y="347.50" width="193.17" height="76.35" rx="2" fill="#afd2de" stroke="#526778" stroke-width="1.2"/>
+<text x="368.18" y="374.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D8</text>
+<text x="368.18" y="389.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Testing</text>
+<text x="368.18" y="402.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">area</text>
+<rect x="38.83" y="338.50" width="193.17" height="94.35" rx="2" fill="#e2c4dc" stroke="#526778" stroke-width="1.2"/>
+<text x="135.42" y="374.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D9</text>
+<text x="135.42" y="389.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Painting</text>
+<text x="135.42" y="402.67" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">area</text>
+<rect x="38.83" y="204.55" width="193.17" height="94.35" rx="2" fill="#c9d1d8" stroke="#526778" stroke-width="1.2"/>
+<text x="135.42" y="240.73" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">D10</text>
+<text x="135.42" y="255.73" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">Painted tanks</text>
+<text x="135.42" y="268.73" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle">storage</text>
+<text x="34.00" y="484.00" fill="#4b6074" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start">570 m × 140 m shown horizontally  |  Grey = restricted T-aisle  |  10 departments; D2 houses two distinct stations</text>
+<text x="34.00" y="514.00" fill="#287c75" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">02  /  SIMPY BOTTLENECK MIGRATION  (TANKS PER 364 OPERATING HOURS)</text>
+<rect x="34.00" y="529.00" width="274.00" height="45.00" rx="7" fill="#e5edf4" stroke="none" stroke-width="1.2"/>
+<text x="47.00" y="548.00" fill="#4b6074" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start">Baseline</text>
+<text x="295.00" y="562.00" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="end">419</text>
+<rect x="324.00" y="529.00" width="274.00" height="45.00" rx="7" fill="#e5edf4" stroke="none" stroke-width="1.2"/>
+<text x="337.00" y="548.00" fill="#4b6074" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start">Fin folding upgrade</text>
+<text x="585.00" y="562.00" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="end">436</text>
+<rect x="614.00" y="529.00" width="274.00" height="45.00" rx="7" fill="#e5edf4" stroke="none" stroke-width="1.2"/>
+<text x="627.00" y="548.00" fill="#4b6074" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start">+ Rib welding capacity</text>
+<text x="875.00" y="562.00" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="end">472</text>
+<rect x="904.00" y="529.00" width="274.00" height="45.00" rx="7" fill="#e5edf4" stroke="none" stroke-width="1.2"/>
+<text x="917.00" y="548.00" fill="#4b6074" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="start">+ Shot blasting capacity</text>
+<text x="1165.00" y="562.00" fill="#102c46" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="end">483</text>
+</svg>
